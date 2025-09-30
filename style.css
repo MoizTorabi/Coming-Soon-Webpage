@@ -25,18 +25,23 @@
     transform: translate(0%);
     color: #FFFFFF;
 }
+.content p{
+    font-size: 24px;
+}
 .content h1{
+    margin: 10px 0;
     font-size: 48px;
     font-weight: 500;
 }
 .content span{
     color: #f237f1;
+    /* color: #18bbc5; */
 }
 .content button{
     background: transparent;
     outline: none;
     padding: 8px 12px;
-    border: 2px solid #FFF;
+    border: 2px solid #f237f1;
     border-radius: 8px;
     color: #FFF;
     display: flex;
@@ -56,7 +61,7 @@
     /* text-align: center; */
 }
 .launch-time div p{
-    font-size: 48px;
+    font-size: 40px;
     margin-bottom: -5px;
 }
 .rocket{
